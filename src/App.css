@@ -1,0 +1,133 @@
+/* --- Step 1: Font Import --- */
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap');
+
+/* --- Step 2: Main Styling --- */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Orbitron', sans-serif; 
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #0d0221; 
+  color: #f0f0f0;
+}
+
+.App {
+  text-align: center;
+}
+
+h1 {
+  color: #a626a6; 
+  margin-bottom: 30px;
+  font-weight: 400;
+  letter-spacing: 2px;
+  text-shadow: 0 0 10px #a626a6, 0 0 20px #a626a6;
+}
+
+.CalcContainer {
+  width: 100%;
+  max-width: 500px; 
+  margin: 0 auto;
+  padding: 25px;
+  border-radius: 20px;
+  background-color: rgba(13, 2, 33, 0.5); 
+  border: 2px solid #a626a6; 
+  box-shadow: 0 0 25px rgba(166, 38, 166, 0.8); 
+}
+
+.Display {
+  background-color: rgba(0, 0, 0, 0.3);
+  text-align: right;
+  padding: 25px;
+  font-size: 3rem;
+  font-weight: 700;
+  border-radius: 10px;
+  margin-bottom: 25px;
+  color: #00f5d4; 
+  text-shadow: 0 0 8px rgba(0, 245, 212, 0.7); 
+  border: 1px solid rgba(0, 245, 212, 0.3);
+}
+
+.ButtonsContainer {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.ButtonKeys {
+  padding: 0; 
+  font-size: 1.6rem;
+  font-weight: 700;
+  background-color: transparent;
+  border-radius: 50%; 
+  aspect-ratio: 1 / 1; 
+  cursor: pointer;
+  color: #ff00ff;
+  border: 2px solid #ff00ff;
+  transition: all 0.2s ease;
+  display: flex; 
+  justify-content: center;
+  align-items: center;
+}
+
+.ButtonKeys:hover {
+  background-color: #ff00ff;
+  color: #0d0221;
+  box-shadow: 0 0 20px #ff00ff; 
+  transform: scale(1.05);
+}
+
+.OperatorButton {
+  color: #00f5d4; 
+  border-color: #00f5d4;
+}
+
+.OperatorButton:hover {
+  background-color: #00f5d4;
+  box-shadow: 0 0 20px #00f5d4;
+}
+
+.ClearButton {
+  color: #ff4300; 
+  border-color: #ff4300;
+}
+
+.ClearButton:hover {
+  background-color: #ff4300;
+  box-shadow: 0 0 20px #ff4300;
+}
+
+.EqualsButton {
+  background-color: #70e12f; 
+  color: #0d0221; 
+  border-color: #70e12f;
+}
+
+.EqualsButton:hover {
+  background-color: #70e12f;
+  box-shadow: 0 0 25px #70e12f;
+}
+
+.Surname {
+  margin-top: 25px;
+}
+
+.Surname .OperatorButton {
+  width: 100%;
+  border-radius: 10px;
+  aspect-ratio: auto; 
+  padding: 15px;
+  color: #a626a6;
+  border-color: #a626a6;
+}
+
+.Surname .OperatorButton:hover {
+  background-color: #a626a6;
+  box-shadow: 0 0 20px #a626a6;
+}
